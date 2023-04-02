@@ -1,0 +1,6 @@
+x = int(input("Entre com o limite Superior 'x':"))
+y = int(input("Entre com o limite Inferior 'y':"))
+somatorio = 0
+for s in range(x, y+1):
+    somatorio = somatorio + s
+print(f"O somatório é: {somatorio}")
