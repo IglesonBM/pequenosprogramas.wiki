@@ -1,0 +1,6 @@
+a=int(input("de qual casa da tabuada deseja: "))
+b=0
+for i in range(1,10+1):
+    b += 1
+    i = a * b
+    print(a ,"x", b ,"=", i)
